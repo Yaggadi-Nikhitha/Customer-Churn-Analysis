@@ -1,0 +1,4 @@
+High monthly charges increase churn risk.
+Customers with low tenure are more likely to churn.
+Month-to-month contracts show higher churn.
+Lack of tech support increases churn probability.

@@ -1,0 +1,11 @@
+CustomerID,Age,Gender,Tenure,MonthlyCharges,TotalCharges,ContractType,InternetService,TechSupport,StreamingTV,Churn
+1,25,Female,12,50,600,Month-to-month,DSL,No,Yes,Yes
+2,40,Male,24,70,1680,One year,Fiber optic,Yes,No,No
+3,30,Female,5,80,400,Month-to-month,Fiber optic,No,Yes,Yes
+4,50,Male,60,60,3600,Two year,DSL,Yes,Yes,No
+5,28,Female,8,75,600,Month-to-month,Fiber optic,No,No,Yes
+6,35,Male,36,65,2340,One year,DSL,Yes,Yes,No
+7,45,Female,48,90,4320,Two year,Fiber optic,Yes,Yes,No
+8,32,Male,10,85,850,Month-to-month,Fiber optic,No,Yes,Yes
+9,29,Female,6,78,468,Month-to-month,DSL,No,No,Yes
+10,55,Male,72,55,3960,Two year,DSL,Yes,No,No
